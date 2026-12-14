@@ -18,7 +18,7 @@
     "eslint-config-airbnb-base": "^13.2.0",
     "eslint-plugin-import": "^2.29.1",
     "globals": "^15.0.0",
-    "jest": "^19.0.2"
+    "jest": "^30.4.2"
   },
   "type": "commonjs"
 }
