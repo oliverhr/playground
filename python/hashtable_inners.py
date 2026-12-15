@@ -1,4 +1,4 @@
-# In a very simpistic way this how a
+# In a very simplistic way this how a
 # hashtable can be implemented
 
 class Entry:
@@ -38,3 +38,4 @@ def main():
 
 if __name__ == '__main__':
 	main()
+
