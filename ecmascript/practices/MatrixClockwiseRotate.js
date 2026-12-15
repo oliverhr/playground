@@ -149,5 +149,7 @@ const main = () => {
   test3()
 };
 
-if (require.main === module) main();
-
+if (require.main === module) {
+  console.log('Matrix clockwise rotation');
+  main();
+}
